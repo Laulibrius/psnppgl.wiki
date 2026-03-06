@@ -27,3 +27,4 @@
 - `09/05/2023` : :gift: PS Collection removed
 - `15/11/2023`: :video_game: PS Portal in JP/NA/EU/AU
     * `02/2024 - 10/2024` - World
+- `17/10/2023`: - :bellhop_bell: [PS5 cloud streaming](https://blog.playstation.com/2023/10/16/ps5-streaming-for-playstation-plus-premium-members-launches-starting-today-in-japan-europe-and-north-america-to-follow/)
